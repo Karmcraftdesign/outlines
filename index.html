@@ -40,10 +40,10 @@
   </div>
 
   <form id="check">
-    <label for="word">To download, type the last word on page 26 of the book.</label>
+    <label for="word">To download, type the last word of Chapter 5 in the book.</label>
     <input id="word" autocomplete="off" autocapitalize="none" spellcheck="false" required>
     <button type="submit">Show downloads</button>
-    <p class="error" id="error" hidden>That's not the word. Check the last word on page 26, without the full stop.</p>
+    <p class="error" id="error" hidden>That's not the word. Check the last word of Chapter 5, without the full stop.</p>
   </form>
 
   <section id="downloads" hidden>
@@ -104,11 +104,11 @@
   </section>
 
   <footer>
-    <p><a href="https://www.instagram.com/karmcraftdesign/">Instagram</a> and <a href="https://www.facebook.com/karmcraftdesign">Facebook</a>: @karmcraftdesign · <a href="https://www.etsy.com/shop/Karmcraft">Etsy</a> and <a href="https://folksy.com/shops/Karmcraft">Folksy</a>: Karmcraft</p>
+    <p><a href="https://www.instagram.com/karmcraftdesign/">Instagram</a> and <a href="https://www.facebook.com/karmcraftdesign">Facebook</a>: @karmcraftdesign · <a href="https://www.etsy.com/shop/Karmcraft">Etsy</a>: Karmcraft</p>
   </footer>
 </main>
 <script>
-  const CHECK = "12e5da9cce6f94f256421d79";
+  const CHECK = "c925935d2f179c909a92aac0";
   async function hash(purpose, word) {
     const clean = word.toLowerCase().replace(/[^a-z]/g, "");
     const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(purpose + ":" + clean));
